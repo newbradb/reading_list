@@ -76,4 +76,14 @@ https://starylev.com.ua/knyga-pisni-svitanku
 - Віднайдені рядки. Поетична антологія 
 https://starylev.com.ua/knyga-vidnaydeni-ryadky-poetycna-antologiya
 
+- Українські записи. Порфирій Мартинович
+https://sens.in.ua/ukrainski-zapysy.-porfyrii-martynovych/
+- Бард і його світ. Як Шекспір став Шекспіром.
+https://sens.in.ua/bard-i-yoho-svit.-yak-shekspir-stav-shekspirom.-stiven-grinblatt/
+- Імператори Візантії. Кевін Лайґо
+https://sens.in.ua/imperatory-vizantii.-kevin-laigo/
 
+- Книга «Вступ до статистичного навчання з прикладами мовою Python»
+https://nashformat.ua/products/vstup-do-statystychnogo-navchannya-z-prykladamy-movoyu-python-709739
+- Книга «Я (романтика). Ілюстроване видання»
+https://nashformat.ua/products/ya-romantyka-.-ilyustrovane-vydannya-955606
