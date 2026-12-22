@@ -73,7 +73,6 @@ https://rozetka.com.ua/ua/451785872/p451785872/
 
 - Пісні світанку. Нова українська фантастика
 https://starylev.com.ua/knyga-pisni-svitanku
-
 - Віднайдені рядки. Поетична антологія 
 https://starylev.com.ua/knyga-vidnaydeni-ryadky-poetycna-antologiya
 
